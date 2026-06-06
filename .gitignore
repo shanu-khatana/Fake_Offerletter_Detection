@@ -1,0 +1,22 @@
+# Compiled class file
+*.class
+
+# Build output
+out/
+target/
+
+# Runtime data (DB + CSV files)
+data/
+
+# SQLite JDBC jar (download manually per lib/README.txt)
+lib/*.jar
+
+# Log file
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
